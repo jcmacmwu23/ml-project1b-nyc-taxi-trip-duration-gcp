@@ -22,4 +22,7 @@ test = ["pytest>=8,<10"]
 taxi = "taxi_mlops.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["taxi_mlops*"]
+include = ["taxi_mlops*", "taxi_gcp*"]
+
+[tool.setuptools.package-data]
+taxi_gcp = ["sql/*.sql"]
